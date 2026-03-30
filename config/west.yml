@@ -17,7 +17,7 @@ manifest:
       remote: petejohanson
       revision: main
     - name: keyboardio-preonic-zmk-module
-      remote: casktrua
+      remote: casktura
       revision: main
     - name: zmk-rgbled-widget
       remote: hitsmaxft
