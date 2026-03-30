@@ -4,23 +4,23 @@ manifest:
       url-base: https://github.com/zmkfirmware
     - name: petejohanson
       url-base: https://github.com/petejohanson
-    - name: keyboardio
-      url-base: https://github.com/keyboardio
     - name: hitsmaxft
       url-base: https://github.com/hitsmaxft
+    - name: casktura
+      url-base: https://github.com/casktura
   projects:
     - name: zmk
       remote: zmkfirmware
-      revision: main
+      revision: v0.3
       import: app/west.yml
     - name: blank-slate-zmk-module
       remote: petejohanson
       revision: main
     - name: keyboardio-preonic-zmk-module
-      remote: keyboardio
+      remote: casktrua
       revision: main
     - name: zmk-rgbled-widget
       remote: hitsmaxft
-      revision: main
+      revision: v0.3
   self:
     path: config
