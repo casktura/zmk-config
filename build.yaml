@@ -15,8 +15,7 @@
 #     shield: corne_left
 #     cmake-args: -DCONFIG_ZMK_USB_LOGGING=y
 #     artifact-name: corne_left_with_logging
-#
----
+
 include:
   - board: bluemicro840_v1
     shield: blanckle
@@ -24,6 +23,9 @@ include:
     shield: settings_reset
   - board: lpgalaxy_blank_slate
   - board: lpgalaxy_blank_slate
+    shield: settings_reset
+  - board: rechteck
+  - board: rechteck
     shield: settings_reset
 #  - board: keyboardio_preonic
 #    snippet: studio-rpc-usb-uart
