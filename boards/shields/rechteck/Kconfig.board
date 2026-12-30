@@ -1,8 +1,0 @@
-# rechteck board configuration
-
-# Copyright (c) 2024 Cole Smith
-# SPDX-License-Identifier: MIT
-
-config BOARD_RECHTECK
-    bool "rechteck"
-    depends on SOC_NRF52840_QIAA
